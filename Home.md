@@ -38,7 +38,7 @@ vscode.commands.registerCommand('myCommand', function() {
 });
 ```
 
-This makes it possible now to also use the error callback of [executeCommand](https://code.visualstudio.com/docs/extensionAPI/vscode-api#_commands) function, if you use the [Visual Studio Code API](https://code.visualstudio.com/docs/extensionAPI/vscode-api):
+This makes it possible now to also use the error callback of [executeCommand](https://code.visualstudio.com/docs/extensionAPI/vscode-api#_commands) function:
 
 ```javascript
 var vscode = require('vscode');
