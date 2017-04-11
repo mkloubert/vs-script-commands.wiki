@@ -52,4 +52,4 @@ vscode.commands.executeCommand('myCommand').then(function(res) {
 });
 ```
 
-**In most cases there should be NO problem**, if you use script that are written for Version 1.x, **but you should check this out first!**
+**In most cases there should be NO problem**, if you use scripts that are written for Version 1.x, **but you should check this out first!**
