@@ -7,5 +7,5 @@
 
 ## Settings [[&uarr;](#table-of-contents)]
 
-### Since version 2.x [[&uarr;](#settings)]
+### Since version 2.x [[&uarr;](#settings-)]
 
