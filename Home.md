@@ -5,7 +5,7 @@
 1. [Changes](#changes-)
    * [Since version 2.x](#since-version-2x-)
 
-## Settings [[&uarr;](#table-of-contents)]
+## Changes [[&uarr;](#table-of-contents)]
 
 ### Since version 2.x [[&uarr;](#settings-)]
 
