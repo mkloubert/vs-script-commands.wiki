@@ -9,7 +9,7 @@
 
 ### Since version 2.x [[&uarr;](#settings-)]
 
-Since Version 2 there is an important change in the execution of scripts by a custom command:
+**Since Version 2 there is an important change in the execution of scripts**:
 
 All scripts are wrapped into a [Promise](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Promise):
 
