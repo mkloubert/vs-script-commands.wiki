@@ -11,7 +11,7 @@
 
 **Since Version 2 there is an important change in the execution of scripts**:
 
-All scripts are wrapped into a [Promise](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Promise):
+All scripts are wrapped into a [Promise](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Promise) now:
 
 ```javascript
 var vscode = require('vscode');
