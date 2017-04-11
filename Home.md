@@ -23,7 +23,7 @@ vscode.commands.registerCommand('myCommand', function() {
             //
             // at the end, the 'resolve()' callback is
             // called and the result of your 'execute()'
-            // is submitted to that callback
+            // function is submitted to that callback
             //
             // IF YOU RETURN A PROMISE:
             // the result or the error value of your Promise
@@ -47,7 +47,8 @@ vscode.commands.executeCommand('myCommand').then(function(res) {
     // result of your script is stored in 'res' now
     // what means, that you can return anything in your script now
 }, function(err) {
-    // handle error
+    // handle error your script
+    // has thrown or returned
 });
 ```
 
