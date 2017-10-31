@@ -7,7 +7,7 @@
 
 ## Changes [[&uarr;](#table-of-contents)]
 
-### Since version 2.x [[&uarr;](#settings-)]
+### Since version 2.x [[&uarr;](#changes-)]
 
 **Since Version 2 there is an important change in the execution of scripts**:
 
